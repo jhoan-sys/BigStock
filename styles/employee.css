@@ -23,13 +23,13 @@ html{
     padding: 12px 16px;
 }
 
-.footer-content{
+.header-content{
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.footer-content #footer-title{
+.header-content #footer-title{
     font-size: 20px;
     font-weight: 700;
     color: #fff;
