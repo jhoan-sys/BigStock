@@ -14,30 +14,31 @@
     <!-- CONTENT MAIN -->
     <main>
         <div class="container">
-            <div class="tittle">
-                <img src="../img/BigStock_SinSlogan_SinFondo.png" alt="">
-                <span>Gestor de inventario inteligente</span>
-            </div>
-            <div class="content-cards">
-                <div class="tittle-cards">
-                    <span id="tittle"><i class="ti ti-user"></i>Iniciar Sesion</span>
-                    <span id="description">Accerder a tu cuenta de BigStock</span>
+            <div class="container-header">
+                <div class="image">
+                    <img src="../img/BigStock-logo.png" alt="Logo">
                 </div>
-                <div class="login">
-                    <div class="name_user flex gap text">
-                        <label for="client">Usuario </label>
-                        <input type="text" placeholder="juan.perez">
+                <div class="text-header">
+                    <span id="title">BigStock</span>
+                    <span id="description">Facil de usar, dificil de olvidar</span>
+                </div>
+            </div>
+            <div class="conatiner-main">
+                <div class="form-login">
+                    <div class="input-user">
+                        <span>Usuario</span>
+                        <input type="text" placeholder="Ingrese usuario..." id="username" name="username" required>
                     </div>
-                    <div class="pass_user flex text">
-                        <label for="client">Contraseña </label>
-                        <input type="password" placeholder="********">
+                    <div class="input-password">
+                        <span>Contraseña</span>
+                        <input type="password" placeholder="Ingrese contraseña..." id="password" name="password" required>
                     </div>
-                    <span class="login-btn">Iniciar Sesion</span>
-                    <span class="register-btn">¿No tiene cuenta?<a href="../templates/register.html">Registrate aquí</a></span>
+                    <span class="btn-login" onclick="handleLogin()">Iniciar Sesion</span>
                 </div>
             </div>
         </div>
     </main>
+    <script src="../script/login.js"></script>
 </body>
 
 </html>

@@ -13,141 +13,118 @@
     margin: 0;
 }
 
-html{
+html, body{
     font-family: 'Montserrat Alternates';
-    background-color: var(--text-color-S);
+    background-image: linear-gradient(to right bottom, rgb(250, 250, 250), rgba(233, 235, 237, 0.2), rgb(250, 250, 250));
     color: var(--text-color-2);
+}
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
 }
 
 .container{
+    width: 448px;
+    height: 550px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
-    text-align: center;
-    line-height: 16px;
-    padding: 16px;
-}
-
-.tittle{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
-.tittle img{
-    width: 35vh;
-    height: 25vh;
-}
-
-.tittle span{
-    margin: 0px 0px 28px;
-}
-
-.content-cards{
-    background-color: var(--cards);
-    margin: 0px 0px 21px;
-    border-radius: .645rem;
+    background-color: #efeded4d;
+    border-color: #dde0e380;
+    border-radius: 12px;
+    border-style: solid;
     border-width: 1px;
-    min-width: 348px;
-    min-height: 370px;
+    box-shadow: #0000 0px 0px 0px 0px;
+    color: #131416;
+}
+.container-header{
+    padding: 24px 24px 32px;
 }
 
-.content-cards .tittle-cards{
-    display: flex;
-    flex-direction: column;
-    padding: 24px;
-}
 
-.tittle-cards #tittle{
+.image{
     display: flex;
     justify-content: center;
+    margin: 0px 0px 8px;
+}
+
+.text-header{
+    margin: 16px 0px 0px;
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 14px;
-    font-size: 25px;
+    justify-content: center;
+}
+
+.text-header #title{
+    font-size: 30px;
     font-weight: 700;
-    margin: 0px 0px 7px;
+    line-height: 32px;
+    color: #131416;
 }
 
-.tittle-cards #description{
-    display: flex;
-    flex-direction: column;
-    font-size: 12px;
-    margin: 6px 0px 0px;
-}
-
-.login{
-    display: flex;
-    flex-direction: column;
-    padding: 0px 24px 21px;
-}
-
-.login .flex{
-    display: flex;
-    text-align: start;
-    flex-direction: column;
-    margin: 0px 0px 7px;
-}
-
-.login .name_user{
-    margin: 0px 0px 16px;
-}
-
-.login .pass_user{
-    margin: 16px 0px 0px;
-}
-
-.login .text{
-    font-size: 14px;
-    font-weight: 500;
-}
-
-.login input{
-    display: flex;
-    font-size: 14px;
-    background-color: #111318;
-    color: var(--text-color-2);
-    border-radius: 8px;
-    border-width: 1px;
+.text-header #description{
+    font-size: 18px;
+    line-height: 24px;
     margin: 8px 0px 0px;
-    padding: 8px 12px;
+    color: var(--text-color-S);
 }
 
-.login .login-btn{
+.container-main{
+    display: flex;
+}
+.form-login{
+    display: flex;
+    flex-direction: column;
+}
+
+.input-user,
+.input-password{
+    margin: 16px 0px 0px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-user span,
+.input-password span{
+    margin-bottom: 4px;
+}
+
+.input-user input,
+.input-password input{
+    padding: 6px 50px;
+    border: 1px solid #dde0e380;
+    border-radius: 4px;
+    background-color: #fff;
+    color: #131416;
+}
+
+.btn-login{
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 14px;
-    font-weight: 500;
+    padding: 6px 100px;
+    font-size: 16px;
+    border: 1px solid #dde0e380;
+    border-radius: 4px;
     background-color: var(--text-color-P);
-    color: var(--text-color-S);
-    border-radius: 8px;
-    border-width: 1px;
+    color: #131416;
     margin: 16px 0px 0px;
-    padding: 8px 12px;
     cursor: pointer;
 }
 
-.login .login-btn:hover{
-    background-color: #009933;
-    color: var(--text-color-2);
+.btn-login:hover{
+    transform: scale(1.08);
+    transition: transform 0.5s;
 }
 
-.register-btn{
-    display: flex;
-    text-align: center;
-    justify-content: center;
-    color: var(--text-color-2);
-    font-size: 14px;
-    margin: 16px 0px 0px;
-    gap: 5px;
+img{
+    width: 96px;
+    height: 80px;
 }
-
-.register-btn a{
-    color: var(--text-color-P);
-}
-
 .ti {
     color: #fff;
 }
